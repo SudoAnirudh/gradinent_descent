@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Gradient Flow Visualizer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Gradient Flow <span class="highlight">Visualizer</span></h1>
+            <p class="subtitle">Interactive demonstration of Backpropagation & Chain Rule</p>
+        </header>
+
+        <main>
+            <div class="visualization-area" id="network-container">
+                <!-- SVG layer for connections -->
+                <svg id="connections-layer"></svg>
+                <!-- Nodes will be injected here via JS -->
+            </div>
+
+            <div class="controls-panel">
+                <div class="control-group">
+                    <button id="btn-forward" class="btn primary">
+                        <span class="icon">▶</span> Forward Pass
+                    </button>
+                    <button id="btn-backward" class="btn secondary" disabled>
+                        <span class="icon">◀</span> Backward Pass (Backprop)
+                    </button>
+                    <button id="btn-step" class="btn accent">
+                        <span class="icon">⚡</span> Train Step
+                    </button>
+                </div>
+                
+                <div class="info-panel glass-panel">
+                    <h3>Math Context</h3>
+                    <div id="math-display">
+                        <p class="placeholder-text">Hover over a node or perform a pass to see the math.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
